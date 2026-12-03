@@ -2,6 +2,8 @@
 
 [doska](https://github.com/romenkova/doska) is a Markdown Kanban app with board sync across clients and an OAuth-protected MCP server. This template runs doska v0.31.1 and PostgreSQL 17 on Railway.
 
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/doska)
+
 ## First sign-in
 
 1. Open the public domain of the `web` service.

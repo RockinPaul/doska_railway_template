@@ -1,0 +1,5 @@
+.git
+.ref
+.DS_Store
+.env
+.env.*

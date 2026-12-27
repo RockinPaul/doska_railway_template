@@ -1,4 +1,4 @@
-FROM ghcr.io/romenkova/doska-server:0.31.1
+FROM ghcr.io/romenkova/doska-server:0.33.0
 
 ENV HOST=:: PORT=8888 AUTH_LOGIN=admin ALWAYS_AUTH=true
 

@@ -1,4 +1,4 @@
-FROM ghcr.io/romenkova/doska-web:0.31.1
+FROM ghcr.io/romenkova/doska-web:0.33.0
 
 ENV PORT=8888 \
     NGINX_ENTRYPOINT_LOCAL_RESOLVERS=1 \

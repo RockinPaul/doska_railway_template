@@ -1,4 +1,4 @@
-# Adapted from apps/client/nginx.conf in doska v0.31.1 (MIT).
+# Adapted from apps/client/nginx.conf in doska v0.33.0 (MIT).
 map $http_x_forwarded_proto $forwarded_proto {
     default $http_x_forwarded_proto;
     ''      $scheme;

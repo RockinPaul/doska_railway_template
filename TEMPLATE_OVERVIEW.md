@@ -1,6 +1,6 @@
 # Deploy and Host doska on Railway
 
-doska is a Markdown Kanban app that syncs boards across browser and desktop sessions. This template deploys doska v0.31.1 with PostgreSQL 17, persistent attachments and an OAuth-protected MCP endpoint.
+doska is a Markdown Kanban app that syncs boards across browser and desktop sessions. This template deploys doska v0.33.0 with PostgreSQL 17, persistent attachments and an OAuth-protected MCP endpoint.
 
 ## About Hosting doska
 
@@ -16,14 +16,14 @@ The web service serves the app and forwards API, OAuth and MCP requests to the p
 
 ### Deployment Dependencies
 
-- [doska v0.31.1](https://github.com/romenkova/doska/releases/tag/v0.31.1)
-- [doska self-hosting documentation](https://github.com/romenkova/doska/tree/v0.31.1/packages/docs/content/self-hosting)
+- [doska v0.33.0](https://github.com/romenkova/doska/releases/tag/v0.33.0)
+- [doska self-hosting documentation](https://github.com/romenkova/doska/tree/v0.33.0/packages/docs/content/self-hosting)
 - [Railway template repository](https://github.com/RockinPaul/doska_railway_template)
 
 ### Implementation Details
 
-- `web` uses the official doska web 0.31.1 image and listens on port 8888. Railway checks `/` and gives this service the public HTTPS domain.
-- `server` uses the official doska server 0.31.1 image and listens on private port 8888. Railway checks `/api/version`. Attachments are stored on a volume at `/data/files`.
+- `web` uses the official doska web 0.33.0 image and listens on port 8888. Railway checks `/` and gives this service the public HTTPS domain.
+- `server` uses the official doska server 0.33.0 image and listens on private port 8888. Railway checks `/api/version`. Attachments are stored on a volume at `/data/files`.
 - `Postgres` uses Railway's PostgreSQL 17.12 image and stores database files on a volume at `/var/lib/postgresql/data`.
 
 Open the `web` domain and sign in as `admin` with `AUTH_PASSWORD` from the `server` service's Variables tab. This password seeds the account on the first run. For MCP, open **Settings → Server MCP** and connect an OAuth-capable HTTP MCP client to the displayed `/mcp` URL.
